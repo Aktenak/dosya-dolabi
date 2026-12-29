@@ -4,15 +4,15 @@
 > responsive on phones, that sorts your PDFs, slides and documents into
 > categories that are real folders on the device. Turkish UI, sideload-only
 > (APK), no internet permission. Built with Flutter.
-> Download the APK from [Releases](https://github.com/tungarix/dosya-dolabi/releases).
+> Download the APK from [Releases](https://github.com/Aktenak/dosya-dolabi/releases).
 
 > **Durum:** Erken erişim · **Platform:** Android (tablet, telefonda da çalışır) ·
-> **Lisans:** MIT · **İndir:** [Son sürüm](https://github.com/tungarix/dosya-dolabi/releases/latest)
+> **Lisans:** MIT · **İndir:** [Son sürüm](https://github.com/Aktenak/dosya-dolabi/releases/latest)
 
 ![Dosya Dolabı Gelen Kutusu: solda kategori ağacı, sağda tablo, belge, slayt ve PDF önizlemeleri olan dosya kartları (örnek dosyalarla)](docs/screenshot.jpg)
 
 Emülatörde ve gerçek bir cihazda denendi, bilinen bir sorun yok. Başka cihazlarda
-denersen ne eksik ya da bozuk, [issue aç](https://github.com/tungarix/dosya-dolabi/issues).
+denersen ne eksik ya da bozuk, [issue aç](https://github.com/Aktenak/dosya-dolabi/issues).
 
 Android tablet (ve telefon) için PDF, slayt ve belge düzenleyici. İndirdiğin ya da aldığın
 dosyalar **Gelen Kutusu**'nda birikir; sen her birini bir **kategoriye** koyarsın
@@ -22,7 +22,7 @@ uygulamasında da aynı düzenle görünür.
 
 ## Kurulum (APK)
 
-1. [Releases](https://github.com/tungarix/dosya-dolabi/releases) sayfasından
+1. [Releases](https://github.com/Aktenak/dosya-dolabi/releases) sayfasından
    `Dosya-Dolabi-X.Y.Z.apk` dosyasını cihazına indir. İstersen release
    notundaki SHA-256 ile dosyayı doğrula.
 2. Aç ve kur. Android "bilinmeyen kaynaklardan yükleme" izni isterse ver.
